@@ -1,0 +1,11 @@
+# Private study reference material
+private_content/*
+!private_content/README.md
+
+# macOS local metadata
+.DS_Store
+
+# Xcode local user state and generated build data
+**/xcuserdata/
+*.xcuserstate
+DerivedData/
